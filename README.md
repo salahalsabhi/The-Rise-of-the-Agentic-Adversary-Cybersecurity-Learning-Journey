@@ -384,9 +384,9 @@ As AI adoption accelerates, preparing for Agentic AI attacks will become an esse
 
 ---
 
-LinkedIn: [
+LinkedIn: [https://www.linkedin.com/feed/update/urn:li:activity:7481379828592513024/]
 
-X: [
+X: [https://x.com/charisma1385/status/2075615037738168628]
 
 ---
 
